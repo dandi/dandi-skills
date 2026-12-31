@@ -48,19 +48,40 @@ Run it with `--help` for the full list of commands.
 ### Claude Code
 
 ```
-/plugin marketplace add dandi/dandi-skills
-/plugin install dandiset-metadata@dandi-skills
+/plugin install dandi-skills --marketplace dandi/dandi-skills
 ```
 
 The skill is also listed in the [CatalystNeuro marketplace](https://github.com/catalystneuro/claude-skills),
 where the `nwb-convert` skill uses it after uploading a conversion to DANDI.
+
+### Claude app
+
+In the Claude app (web, desktop, or Cowork), go to
+[claude.ai/customize/plugins](https://claude.ai/customize/plugins), select
+**Add > Add marketplace**, and enter `dandi/dandi-skills`. Then select the
+`dandi-skills` plugin and **Add**. It also loads in new Claude Code sessions where you
+are signed in with that account, including Claude Code on the web. If the skill is not
+there yet in a terminal session, run `/reload-plugins`.
+
+### Agent Package Manager (APM)
+
+[APM](https://microsoft.github.io/apm/) installs the skill for any compatible AI agent
+and records which versions and dependencies a project uses.
+[Install APM](https://microsoft.github.io/apm/getting-started/installation/) first,
+for example with `pip install apm-cli`.
+
+Then run the appropriate command from the project's directory:
+
+```bash
+apm install dandi/dandi-skills/dandiset-metadata --target claude  # For local Claude Code
+apm install dandi/dandi-skills/dandiset-metadata --target agent-skills  # For others
+```
+
+This puts the skill in `.claude/skills/` or `.agents/skills/`, respectively.
+To install for all of your projects, add `--global`.
 
 ### Other Agents
 
 Copy or symlink the `dandiset-metadata` folder into the agent's skills directory
 (for example `~/.claude/skills/`, `.agents/skills/`, or wherever your agent looks),
 or point the agent at `dandiset-metadata/SKILL.md` directly.
-
-## License
-
-Apache 2.0

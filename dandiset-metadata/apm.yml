@@ -1,0 +1,6 @@
+name: dandiset-metadata
+version: "0.1.0"
+description: "Populate or improve dandiset metadata on the DANDI Archive: contributors with ORCIDs and ROR affiliations, funders and awards, related publications, subject terms, keywords, license, and ethics approval, with every identifier taken from a live lookup."
+author: DANDI Archive
+license: Apache-2.0
+type: skill

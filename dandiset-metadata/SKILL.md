@@ -1,17 +1,12 @@
 ---
 name: dandiset-metadata
 description: >
-  Populate or improve the metadata of a dandiset on the DANDI Archive: contributors with
-  ORCIDs and ROR affiliations, the contact person, funders with award numbers, related
-  publications and code, subject terms (brain regions, cell types, disorders, cognitive
-  concepts), keywords, license, and ethics approval. Use after uploading data to DANDI,
-  when preparing a dandiset for publication, or when asked to review, complete, or fix
-  dandiset metadata. Every identifier comes from a live lookup, never from memory.
-license: Apache-2.0
+  Populate or improve dandiset metadata on the DANDI Archive: contributors with ORCIDs and
+  ROR affiliations, funders and awards, related publications, subject terms, keywords,
+  license, and ethics approval, with every identifier taken from a live lookup. Use after
+  uploading data to DANDI, when preparing a dandiset for publication, or when asked to
+  review, complete, or fix dandiset metadata.
 compatibility: Needs network access and Python 3.10+ with requests and dandischema (or uv, which installs them).
-metadata:
-  author: DANDI Archive
-  version: "0.1.0"
 ---
 
 # Dandiset Metadata

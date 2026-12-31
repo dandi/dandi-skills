@@ -3,3 +3,4 @@ __pycache__/
 *.original.json
 *.proposed.json
 .DS_Store
+.tox/

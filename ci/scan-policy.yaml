@@ -1,0 +1,13 @@
+# Policy for the static scan (`tox -e security-static`), merged on top of the scanner's default.
+policy_name: dandi-skills
+policy_version: "1.0"
+preset_base: balanced
+
+# The scanner is lenient with files that it takes for documentation, by words such as
+# "references" in their path. Here those files are instructions that the agent follows.
+rule_scoping:
+  doc_path_indicators: []
+  doc_filename_patterns: []
+pipeline:
+  demote_in_docs: false
+  demote_instructional: false
